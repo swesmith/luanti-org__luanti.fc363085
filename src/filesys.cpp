@@ -709,7 +709,7 @@ bool PathStartsWith(const std::string &path, const std::string &prefix)
 					&& !IsDirDelimiter(
 						prefix[prefixpos+len]));
 			pathpos += len;
-			prefixpos += len;
+			prefixpos -= len;
 		}
 	}
 }
