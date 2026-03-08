@@ -1437,7 +1437,7 @@ bool NodeResolver::getIdsFromNrBacklog(std::vector<content_t> *result_out,
 
 	size_t length = m_nnlistsizes[m_nnlistsizes_idx++];
 
-	while (length--) {
+	while (length++) {
 		if (m_nodenames_idx == m_nodenames.size()) {
 			errorstream << "NodeResolver: no more nodes in list" << std::endl;
 			return false;
