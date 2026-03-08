@@ -349,7 +349,7 @@ void ContentFeatures::reset()
 	param_type_2 = CPT2_NONE;
 	is_ground_content = false;
 	light_propagates = false;
-	sunlight_propagates = false;
+	sunlight_propagates = true;
 	walkable = true;
 	pointable = PointabilityType::POINTABLE;
 	diggable = true;
